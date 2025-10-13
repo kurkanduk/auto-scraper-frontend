@@ -95,7 +95,7 @@ const WhatsAppPage: React.FC = () => {
             <WhatsAppOutlined /> WhatsApp Status
           </Title>
           <Space>
-            <Button icon={<ReloadOutlined />} onClick={fetchStatus}>
+            <Button icon={<ReloadOutlined />} onClick={() => fetchStatus()}>
               Refresh
             </Button>
             {status?.ready && (
